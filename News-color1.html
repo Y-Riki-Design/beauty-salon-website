@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>秋のおすすめヘアカラーのご紹介 | LUMIÈRE Hair & Beauty Salon</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600&family=Noto+Sans+JP:wght@300;400;500&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="Home.css">
+    <link rel="stylesheet" href="News.css">
+</head>
+<body>
+
+<header class="header">
+    <a href="Home.html" class="logo">
+        LUMIÈRE
+        <span>HAIR & BEAUTY SALON</span>
+    </a>
+
+    <nav class="nav" id="site-nav">
+        <a href="Home.html#concept">CONCEPT</a>
+        <a href="Home.html#menu">MENU</a>
+        <a href="Home.html#style">STYLE</a>
+        <a href="Home.html#staff">STAFF</a>
+        <a href="Home.html#salon">SALON</a>
+    </nav>
+
+    <a href="Contact.html" class="header-reserve">CONTACT</a>
+
+    <button class="menu-button" type="button" aria-label="メニューを開く" aria-expanded="false" aria-controls="site-nav">
+        <span></span>
+        <span></span>
+    </button>
+</header>
+
+<main>
+
+    <section class="news-hero">
+        <p class="section-label">NEWS / INFORMATION</p>
+        <h1>News.</h1>
+        <p class="news-ja">お知らせ</p>
+        <div class="hero-line"></div>
+    </section>
+
+    <article class="article-wrap">
+
+        <div class="article-meta">
+            <time datetime="2026-09-20">2026.09.20</time>
+            <span class="article-category">HAIR COLOR</span>
+        </div>
+
+        <h1 class="article-title">秋のおすすめヘアカラーのご紹介</h1>
+
+        <p class="article-lead">
+            季節が移り変わるこの時期に、髪色も少しだけ秋らしく。
+            LUMIÈREから、秋の装いに自然になじむヘアカラーをご紹介します。
+        </p>
+
+        <div class="article-content">
+
+            <h2>やわらかな深みを楽しむ秋カラー</h2>
+
+            <p>
+                秋は、落ち着きのあるブラウンやベージュ系のカラーが人気の季節です。
+                肌なじみのよい色味を選ぶことで、派手になりすぎず、
+                自然なツヤと柔らかな印象を楽しめます。
+            </p>
+
+            <h2>一人ひとりに合わせた色選び</h2>
+
+            <p>
+                同じカラーでも、髪質や現在の髪色によって仕上がりは異なります。
+                カウンセリングでは、普段の服装やお好みの雰囲気も伺いながら、
+                お客様に合った色味をご提案いたします。
+            </p>
+
+            <h2>お気軽にご相談ください</h2>
+
+            <p>
+                「雰囲気を変えたいけれど、どんな色が似合うかわからない」
+                という方も、ぜひご相談ください。
+                季節に合わせたカラーを一緒に見つけていきましょう。
+            </p>
+
+        </div>
+
+        <div class="article-note">
+            ※髪の状態や施術履歴によって、施術内容・仕上がりは異なります。
+            詳しくはご来店時にご相談ください。
+        </div>
+
+        <a href="Home.html#news" class="article-back">
+            BACK TO NEWS <span>→</span>
+        </a>
+
+    </article>
+
+    <section class="news-reservation">
+        <p class="section-label">RESERVATION</p>
+
+        <h2>Your new beauty<br>starts here.</h2>
+
+        <p>ご予約・お問い合わせはこちらから。</p>
+
+        <a href="Contact.html" class="reserve-button">
+            ONLINE RESERVATION <span>→</span>
+        </a>
+    </section>
+
+</main>
+
+<footer class="footer">
+
+    <div class="footer-top">
+
+        <div class="footer-logo">
+            LUMIÈRE
+            <span>HAIR & BEAUTY SALON</span>
+        </div>
+
+        <div class="footer-links">
+            <a href="Home.html#concept">CONCEPT</a>
+            <a href="Home.html#menu">MENU</a>
+            <a href="Home.html#style">STYLE</a>
+            <a href="Home.html#staff">STAFF</a>
+            <a href="Home.html#salon">SALON</a>
+        </div>
+
+    </div>
+
+    <div class="footer-bottom">
+        <p>© LUMIÈRE HAIR & BEAUTY SALON</p>
+        <a href="#">Instagram</a>
+    </div>
+
+</footer>
+
+<script>
+const menuButton = document.querySelector('.menu-button');
+const siteNav = document.querySelector('.nav');
+
+if (menuButton && siteNav) {
+
+    menuButton.addEventListener('click', () => {
+
+        const isOpen = siteNav.classList.toggle('is-open');
+
+        menuButton.classList.toggle('is-open', isOpen);
+
+        menuButton.setAttribute('aria-expanded', String(isOpen));
+
+        menuButton.setAttribute(
+            'aria-label',
+            isOpen ? 'メニューを閉じる' : 'メニューを開く'
+        );
+
+    });
+
+    siteNav.querySelectorAll('a').forEach((link) => {
+
+        link.addEventListener('click', () => {
+
+            siteNav.classList.remove('is-open');
+            menuButton.classList.remove('is-open');
+
+            menuButton.setAttribute('aria-expanded', 'false');
+            menuButton.setAttribute('aria-label', 'メニューを開く');
+
+        });
+
+    });
+
+    document.addEventListener('keydown', (event) => {
+
+        if (event.key === 'Escape') {
+
+            siteNav.classList.remove('is-open');
+            menuButton.classList.remove('is-open');
+
+            menuButton.setAttribute('aria-expanded', 'false');
+            menuButton.setAttribute('aria-label', 'メニューを開く');
+
+        }
+
+    });
+
+}
+</script>
+
+</body>
+</html>

@@ -1,0 +1,266 @@
+/* =========================
+   LUMIÈRE NEWS ARTICLE
+========================= */
+
+.news-hero {
+    padding: 155px 20px 95px;
+    text-align: center;
+    background: #e8e2d9;
+}
+
+.news-hero .section-label {
+    color: #8b7c6d;
+    font-size: 12px;
+    letter-spacing: .28em;
+}
+
+.news-hero h1 {
+    margin-top: 18px;
+    font-family: "Cormorant Garamond", serif;
+    font-size: clamp(48px, 7vw, 82px);
+    font-weight: 400;
+    line-height: 1.08;
+}
+
+.news-hero .news-ja {
+    margin-top: 18px;
+    color: #8b7c6d;
+    font-size: 12px;
+    letter-spacing: .18em;
+}
+
+.news-hero .hero-line {
+    width: 42px;
+    height: 1px;
+    margin: 32px auto 0;
+    background: #9a8875;
+}
+
+
+/* =========================
+   ARTICLE
+========================= */
+
+.article-wrap {
+    width: min(850px, calc(100% - 48px));
+    margin: 0 auto;
+    padding: 95px 0 120px;
+}
+
+.article-meta {
+    display: flex;
+    align-items: center;
+    gap: 18px;
+    padding-bottom: 24px;
+    border-bottom: 1px solid rgba(41, 39, 36, .25);
+    color: #8b7c6d;
+    font-family: "Cormorant Garamond", serif;
+    font-size: 15px;
+    letter-spacing: .08em;
+}
+
+.article-category {
+    padding: 4px 12px;
+    border: 1px solid #b9aa99;
+    font-family: "Noto Sans JP", sans-serif;
+    font-size: 10px;
+    letter-spacing: .12em;
+}
+
+.article-title {
+    margin: 38px 0 42px;
+    font-size: clamp(23px, 3vw, 30px);
+    font-weight: 400;
+    line-height: 1.9;
+    letter-spacing: .06em;
+}
+
+.article-lead {
+    margin-bottom: 48px;
+    color: #6f6962;
+    font-size: 14px;
+    line-height: 2.5;
+}
+
+
+/* =========================
+   ARTICLE CONTENT
+========================= */
+
+.article-content h2 {
+    margin: 52px 0 20px;
+    font-family: "Cormorant Garamond", serif;
+    font-size: 30px;
+    font-weight: 400;
+    letter-spacing: .04em;
+}
+
+.article-content p {
+    margin: 0 0 24px;
+    color: #625d57;
+    font-size: 13px;
+    line-height: 2.6;
+    letter-spacing: .035em;
+}
+
+
+/* =========================
+   ARTICLE NOTE
+========================= */
+
+.article-note {
+    margin-top: 42px;
+    padding: 28px 32px;
+    background: #eee9e2;
+    color: #6f6962;
+    font-size: 12px;
+    line-height: 2.2;
+}
+
+
+/* =========================
+   BACK TO NEWS
+========================= */
+
+.article-back {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: fit-content;
+    min-width: 220px;
+    margin: 70px auto 0;
+    padding: 14px 0;
+    border-bottom: 1px solid #292724;
+    font-family: "Cormorant Garamond", serif;
+    font-size: 13px;
+    letter-spacing: .16em;
+    transition: gap .3s, opacity .3s;
+    gap: 25px;
+}
+
+.article-back:hover {
+    gap: 35px;
+    opacity: .65;
+}
+
+.article-back span {
+    font-size: 18px;
+}
+
+
+/* =========================
+   RESERVATION
+========================= */
+
+.news-reservation {
+    padding: 100px 20px;
+    background: #e8e2d9;
+    text-align: center;
+}
+
+.news-reservation .section-label {
+    color: #8b7c6d;
+}
+
+.news-reservation h2 {
+    margin-top: 20px;
+    font-family: "Cormorant Garamond", serif;
+    font-size: clamp(38px, 6vw, 65px);
+    font-weight: 400;
+    line-height: 1.1;
+}
+
+.news-reservation p {
+    margin-top: 22px;
+    color: #6f6962;
+    font-size: 12px;
+}
+
+.news-reservation .reserve-button {
+    margin-top: 32px;
+    background: #292724;
+    color: #f5f2ed;
+    border-color: #292724;
+}
+
+.news-reservation .reserve-button:hover {
+    background: transparent;
+    color: #292724;
+}
+
+
+/* =========================
+   TABLET
+========================= */
+
+@media (max-width: 900px) {
+
+    .news-hero {
+        padding: 130px 20px 75px;
+    }
+
+    .article-wrap {
+        padding: 75px 0 95px;
+    }
+
+}
+
+
+/* =========================
+   MOBILE
+========================= */
+
+@media (max-width: 600px) {
+
+    .news-hero {
+        padding: 115px 18px 65px;
+    }
+
+    .news-hero h1 {
+        font-size: 55px;
+    }
+
+    .article-wrap {
+        width: calc(100% - 42px);
+        padding: 58px 0 75px;
+    }
+
+    .article-meta {
+        gap: 12px;
+        font-size: 13px;
+    }
+
+    .article-title {
+        margin: 30px 0 32px;
+        font-size: 21px;
+    }
+
+    .article-lead {
+        font-size: 12px;
+        line-height: 2.35;
+    }
+
+    .article-content h2 {
+        margin-top: 40px;
+        font-size: 26px;
+    }
+
+    .article-content p {
+        font-size: 12px;
+        line-height: 2.4;
+    }
+
+    .article-note {
+        padding: 22px 20px;
+        font-size: 11px;
+    }
+
+    .news-reservation {
+        padding: 75px 20px;
+    }
+
+    .news-reservation h2 {
+        font-size: 43px;
+    }
+
+}

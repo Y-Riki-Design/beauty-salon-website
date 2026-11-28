@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact | LUMIÈRE Hair & Beauty Salon</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600&family=Noto+Sans+JP:wght@300;400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="Home.css">
+  <link rel="stylesheet" href="Contact.css">
+</head>
+
+<body>
+
+<header class="header">
+  <a href="Home.html" class="logo">LUMIÈRE</a>
+
+  <nav class="nav">
+    <a href="Home.html#concept">CONCEPT</a>
+    <a href="Home.html#menu">MENU</a>
+    <a href="Home.html#style">STYLE</a>
+    <a href="Home.html#staff">STAFF</a>
+    <a href="Home.html#salon">SALON</a>
+  </nav>
+
+  <a href="Contact.html" class="reserve-button">CONTACT</a>
+
+  <button class="menu-toggle" aria-label="メニューを開く">
+    <span></span>
+    <span></span>
+  </button>
+</header>
+
+<main>
+
+  <section class="contact-hero">
+    <p class="section-en">CONTACT</p>
+    <h1>Contact.</h1>
+    <p class="section-ja">お問い合わせ</p>
+    <div class="hero-line"></div>
+    <p class="contact-intro">
+      ご予約やメニューに関するご質問など、<br>
+      お気軽にお問い合わせください。
+    </p>
+  </section>
+
+  <section class="contact-section">
+
+    <div class="contact-heading">
+      <span>01</span>
+      <h2>Send us a message</h2>
+      <p>お問い合わせフォーム</p>
+    </div>
+
+    <form class="contact-form" id="contactForm">
+
+      <div class="form-row">
+        <div class="form-group">
+          <label for="name">お名前 <span>必須</span></label>
+          <input type="text" id="name" name="name" placeholder="山田 花子" required>
+        </div>
+
+        <div class="form-group">
+          <label for="furigana">フリガナ <span>必須</span></label>
+          <input type="text" id="furigana" name="furigana" placeholder="ヤマダ ハナコ" required>
+        </div>
+      </div>
+
+      <div class="form-row">
+        <div class="form-group">
+          <label for="email">メールアドレス <span>必須</span></label>
+          <input type="email" id="email" name="email" placeholder="example@email.com" required>
+        </div>
+
+        <div class="form-group">
+          <label for="phone">電話番号</label>
+          <input type="tel" id="phone" name="phone" placeholder="090-0000-0000">
+        </div>
+      </div>
+
+      <div class="form-group">
+        <label for="category">お問い合わせ内容 <span>必須</span></label>
+        <select id="category" name="category" required>
+          <option value="" disabled selected>選択してください</option>
+          <option value="reservation">ご予約について</option>
+          <option value="menu">メニュー・料金について</option>
+          <option value="treatment">施術について</option>
+          <option value="other">その他</option>
+        </select>
+      </div>
+
+      <div class="form-group">
+        <label for="message">お問い合わせ詳細 <span>必須</span></label>
+        <textarea id="message" name="message" rows="7"
+          placeholder="お問い合わせ内容をご入力ください。" required></textarea>
+      </div>
+
+      <div class="privacy-check">
+        <label>
+          <input type="checkbox" required>
+          <span>個人情報の取り扱いについて同意します。</span>
+        </label>
+      </div>
+
+      <button type="submit" class="contact-submit">
+        SEND MESSAGE
+        <span>→</span>
+      </button>
+
+    </form>
+  </section>
+
+  <section class="contact-bottom">
+    <p>Thank you for getting in touch.</p>
+    <h2>ご連絡をお待ちしております。</h2>
+    <a href="Home.html">BACK TO HOME <span>→</span></a>
+  </section>
+
+</main>
+
+<footer class="footer">
+  <div class="footer-inner">
+    <div class="footer-logo">LUMIÈRE</div>
+    <p>Hair & Beauty Salon</p>
+    <small>© LUMIÈRE Hair & Beauty Salon. All Rights Reserved.</small>
+  </div>
+</footer>
+
+<script>
+const menuToggle = document.querySelector('.menu-toggle');
+const nav = document.querySelector('.nav');
+
+if (menuToggle && nav) {
+  menuToggle.addEventListener('click', () => {
+    menuToggle.classList.toggle('active');
+    nav.classList.toggle('active');
+  });
+}
+
+document.getElementById('contactForm').addEventListener('submit', function(e) {
+  e.preventDefault();
+  alert('お問い合わせ内容を確認しました。\\n実際に送信するには、メール送信サービスの設定が必要です。');
+});
+</script>
+
+</body>
+</html>

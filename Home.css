@@ -1,0 +1,1167 @@
+/* =========================
+   RESET
+========================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background: #f5f2ed;
+    color: #292724;
+    font-family: "Noto Sans JP", sans-serif;
+    font-weight: 300;
+    line-height: 1.8;
+}
+
+img {
+    width: 100%;
+    display: block;
+    object-fit: cover;
+}
+
+a {
+    color: inherit;
+    text-decoration: none;
+}
+
+
+/* =========================
+   HEADER
+========================= */
+
+.header {
+    position: absolute;
+    top: 0;
+    left: 0;
+
+    width: 100%;
+    height: 100px;
+
+    display: flex;
+    align-items: center;
+
+    padding: 0 5vw;
+
+    z-index: 10;
+}
+
+.logo {
+    font-family: "Cormorant Garamond", serif;
+    font-size: 30px;
+    letter-spacing: 0.12em;
+
+    line-height: 1;
+}
+
+.logo span {
+    display: block;
+
+    margin-top: 8px;
+
+    font-family: "Noto Sans JP", sans-serif;
+    font-size: 8px;
+    letter-spacing: 0.22em;
+}
+
+.nav {
+    display: flex;
+    gap: 35px;
+
+    margin-left: auto;
+    margin-right: 45px;
+}
+
+.nav a {
+    font-size: 11px;
+    letter-spacing: 0.15em;
+
+    transition: opacity 0.3s;
+}
+
+.nav a:hover {
+    opacity: 0.5;
+}
+
+.header-reserve {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    height: 42px;
+    padding: 0 25px;
+
+    border: 1px solid #292724;
+
+    font-size: 10px;
+    letter-spacing: 0.12em;
+
+    transition: 0.3s;
+}
+
+.header-reserve:hover {
+    background: #292724;
+    color: #fff;
+}
+
+
+/* MENU BUTTON */
+
+.menu-button {
+    display: none;
+
+    border: none;
+    background: none;
+
+    width: 40px;
+    height: 40px;
+}
+
+.menu-button span {
+    display: block;
+
+    width: 25px;
+    height: 1px;
+
+    background: #292724;
+
+    margin: 7px auto;
+}
+
+
+/* =========================
+   HERO
+========================= */
+
+.hero {
+    position: relative;
+
+    height: 100vh;
+    min-height: 700px;
+
+    overflow: hidden;
+}
+
+.hero-image {
+    position: absolute;
+
+    top: 0;
+    right: 0;
+
+    width: 67%;
+    height: 100%;
+}
+
+.hero-image img {
+    height: 100%;
+    object-position: center;
+}
+
+.hero-content {
+    position: absolute;
+
+    left: 8vw;
+    top: 50%;
+
+    transform: translateY(-50%);
+
+    z-index: 2;
+}
+
+.hero-small {
+    font-size: 11px;
+    letter-spacing: 0.3em;
+
+    margin-bottom: 25px;
+}
+
+.hero h1 {
+    font-family: "Cormorant Garamond", serif;
+
+    font-size: clamp(65px, 8vw, 125px);
+    font-weight: 400;
+
+    line-height: 0.9;
+    letter-spacing: -0.02em;
+}
+
+.hero-jp {
+    margin-top: 35px;
+
+    font-size: 14px;
+    letter-spacing: 0.15em;
+}
+
+.scroll {
+    position: absolute;
+
+    bottom: 40px;
+    left: 5vw;
+
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.scroll span {
+    font-family: "Cormorant Garamond", serif;
+
+    font-size: 13px;
+    letter-spacing: 0.2em;
+}
+
+.scroll i {
+    width: 60px;
+    height: 1px;
+
+    background: #292724;
+
+    display: block;
+}
+
+
+/* =========================
+   COMMON
+========================= */
+
+.section {
+    padding: 150px 8vw;
+}
+
+.section-label {
+    font-family: "Cormorant Garamond", serif;
+
+    font-size: 16px;
+    letter-spacing: 0.25em;
+}
+
+.section h2 {
+    font-family: "Cormorant Garamond", serif;
+
+    font-size: clamp(45px, 5vw, 75px);
+    font-weight: 400;
+
+    line-height: 1;
+}
+
+
+/* =========================
+   CONCEPT
+========================= */
+
+.concept {
+    display: grid;
+
+    grid-template-columns: 1fr 0.8fr;
+
+    gap: 10vw;
+
+    align-items: center;
+}
+
+.concept-image {
+    height: 700px;
+}
+
+.concept-image img {
+    height: 100%;
+}
+
+.concept-content h2 {
+    margin-top: 35px;
+}
+
+.concept-text {
+    max-width: 430px;
+
+    margin-top: 35px;
+
+    font-size: 13px;
+    line-height: 2.4;
+}
+
+.concept-text + .concept-text {
+    margin-top: 15px;
+}
+
+
+/* MORE LINK */
+
+.more-link {
+    display: inline-flex;
+    align-items: center;
+    gap: 25px;
+
+    margin-top: 45px;
+
+    padding-bottom: 10px;
+
+    border-bottom: 1px solid #292724;
+
+    font-size: 10px;
+    letter-spacing: 0.2em;
+}
+
+.more-link span {
+    font-size: 17px;
+
+    transition: transform 0.3s;
+}
+
+.more-link:hover span {
+    transform: translateX(8px);
+}
+
+
+/* =========================
+   MENU
+========================= */
+
+.menu {
+    background: #e8e2d9;
+}
+
+.section-heading {
+    display: flex;
+
+    justify-content: space-between;
+    align-items: end;
+
+    margin-bottom: 70px;
+}
+
+.section-heading h2 {
+    margin-top: 20px;
+}
+
+.section-heading > p {
+    font-size: 13px;
+    line-height: 2;
+}
+
+.menu-list {
+    border-top: 1px solid rgba(41, 39, 36, 0.3);
+}
+
+.menu-item {
+    display: grid;
+
+    grid-template-columns: 100px 1fr auto;
+
+    align-items: center;
+
+    padding: 35px 0;
+
+    border-bottom: 1px solid rgba(41, 39, 36, 0.3);
+}
+
+.menu-number {
+    font-family: "Cormorant Garamond", serif;
+
+    font-size: 15px;
+}
+
+.menu-name {
+    display: flex;
+    align-items: baseline;
+    gap: 20px;
+}
+
+.menu-name h3 {
+    font-family: "Cormorant Garamond", serif;
+
+    font-size: 30px;
+    font-weight: 400;
+}
+
+.menu-name p {
+    font-size: 11px;
+}
+
+.menu-price {
+    font-family: "Cormorant Garamond", serif;
+
+    font-size: 20px;
+}
+
+
+/* =========================
+   STYLE
+========================= */
+
+.style {
+    background: #f5f2ed;
+}
+
+.style-heading {
+    margin-bottom: 70px;
+}
+
+.style-heading h2 {
+    margin-top: 20px;
+}
+
+.style-grid {
+    display: grid;
+
+    grid-template-columns: repeat(2, 1fr);
+
+    gap: 80px 30px;
+}
+
+.style-card {
+    display: block;
+}
+
+.style-card img {
+    height: 550px;
+
+    transition: transform 0.6s;
+}
+
+.style-card:hover img {
+    transform: scale(1.02);
+}
+
+.style-large img {
+    height: 700px;
+}
+
+.style-info {
+    display: flex;
+    justify-content: space-between;
+
+    margin-top: 20px;
+}
+
+.style-info p {
+    font-family: "Cormorant Garamond", serif;
+
+    font-size: 14px;
+}
+
+.style-info h3 {
+    font-family: "Cormorant Garamond", serif;
+
+    font-size: 25px;
+    font-weight: 400;
+}
+
+
+/* =========================
+   STAFF
+========================= */
+
+.staff {
+    background: #e8e2d9;
+}
+
+.staff-grid {
+    display: grid;
+
+    grid-template-columns: repeat(3, 1fr);
+
+    gap: 30px;
+}
+
+.staff-image {
+    height: 550px;
+}
+
+.staff-image img {
+    height: 100%;
+}
+
+.staff-info {
+    margin-top: 20px;
+}
+
+.staff-info p {
+    font-family: "Cormorant Garamond", serif;
+
+    font-size: 14px;
+}
+
+.staff-info h3 {
+    font-family: "Cormorant Garamond", serif;
+
+    font-size: 23px;
+    font-weight: 400;
+
+    letter-spacing: 0.08em;
+}
+
+
+/* =========================
+   SALON
+========================= */
+
+.salon {
+    display: grid;
+
+    grid-template-columns: 1fr 1fr;
+
+    padding: 0;
+}
+
+.salon-image {
+    height: 850px;
+}
+
+.salon-image img {
+    height: 100%;
+}
+
+.salon-content {
+    padding: 120px 8vw;
+
+    display: flex;
+    flex-direction: column;
+
+    justify-content: center;
+}
+
+.salon-content h2 {
+    margin-top: 30px;
+}
+
+.salon-details {
+    margin-top: 70px;
+}
+
+.salon-details > div {
+    margin-bottom: 30px;
+}
+
+.salon-details span {
+    font-family: "Cormorant Garamond", serif;
+
+    font-size: 12px;
+    letter-spacing: 0.2em;
+}
+
+.salon-details p {
+    margin-top: 5px;
+
+    font-size: 12px;
+}
+
+
+/* =========================
+   NEWS
+========================= */
+
+.news-list {
+    border-top: 1px solid rgba(41, 39, 36, 0.3);
+}
+
+.news-item {
+    display: grid;
+
+    grid-template-columns: 160px 1fr 30px;
+
+    align-items: center;
+
+    padding: 25px 0;
+
+    border-bottom: 1px solid rgba(41, 39, 36, 0.3);
+
+    transition: opacity 0.3s;
+}
+
+.news-item:hover {
+    opacity: 0.5;
+}
+
+.news-item time {
+    font-family: "Cormorant Garamond", serif;
+
+    font-size: 15px;
+}
+
+.news-item p {
+    font-size: 13px;
+}
+
+.news-item span {
+    font-size: 18px;
+}
+
+
+/* =========================
+   RESERVATION
+========================= */
+
+.reservation {
+    padding: 170px 8vw;
+
+    background: #292724;
+
+    color: #f5f2ed;
+
+    text-align: center;
+}
+
+.reservation h2 {
+    margin-top: 30px;
+
+    font-family: "Cormorant Garamond", serif;
+
+    font-size: clamp(55px, 7vw, 100px);
+
+    font-weight: 400;
+
+    line-height: 0.95;
+}
+
+.reservation > .reservation-inner > p:not(.section-label) {
+    margin-top: 35px;
+
+    font-size: 13px;
+}
+
+.reserve-button {
+    display: inline-flex;
+    align-items: center;
+    gap: 30px;
+
+    margin-top: 45px;
+
+    padding: 18px 35px;
+
+    border: 1px solid #f5f2ed;
+
+    font-size: 10px;
+    letter-spacing: 0.2em;
+
+    transition: 0.3s;
+}
+
+.reserve-button:hover {
+    background: #f5f2ed;
+    color: #292724;
+}
+
+.reserve-button span {
+    font-size: 18px;
+}
+
+
+/* =========================
+   FOOTER
+========================= */
+
+.footer {
+    padding: 60px 5vw 30px;
+
+    background: #292724;
+
+    color: #f5f2ed;
+}
+
+.footer-top {
+    display: flex;
+
+    justify-content: space-between;
+
+    padding-bottom: 80px;
+}
+
+.footer-logo {
+    font-family: "Cormorant Garamond", serif;
+
+    font-size: 35px;
+    letter-spacing: 0.1em;
+}
+
+.footer-logo span {
+    display: block;
+
+    font-family: "Noto Sans JP", sans-serif;
+
+    font-size: 8px;
+    letter-spacing: 0.2em;
+}
+
+.footer-links {
+    display: flex;
+    gap: 30px;
+}
+
+.footer-links a {
+    font-size: 10px;
+    letter-spacing: 0.15em;
+}
+
+.footer-bottom {
+    display: flex;
+
+    justify-content: space-between;
+
+    padding-top: 25px;
+
+    border-top: 1px solid rgba(245, 242, 237, 0.3);
+
+    font-size: 9px;
+    letter-spacing: 0.1em;
+}
+
+
+/* =========================
+   TABLET
+========================= */
+
+@media (max-width: 900px) {
+
+    .nav {
+        display: none;
+    }
+
+    .header-reserve {
+        margin-left: auto;
+        margin-right: 15px;
+    }
+
+    .menu-button {
+        display: block;
+    }
+
+    .hero-image {
+        width: 80%;
+    }
+
+    .hero-content {
+        left: 6vw;
+    }
+
+    .concept {
+        grid-template-columns: 1fr;
+        gap: 60px;
+    }
+
+    .concept-image {
+        height: 600px;
+    }
+
+    .style-grid {
+        gap: 50px 20px;
+    }
+
+    .style-card img,
+    .style-large img {
+        height: 500px;
+    }
+
+    .staff-image {
+        height: 450px;
+    }
+
+    .salon-image {
+        height: 650px;
+    }
+
+}
+
+
+/* =========================
+   MOBILE
+========================= */
+
+@media (max-width: 600px) {
+
+    .header {
+        height: 80px;
+
+        padding: 0 20px;
+    }
+
+    .logo {
+        font-size: 24px;
+    }
+
+    .header-reserve {
+        display: none;
+    }
+
+    .hero {
+        height: 100svh;
+        min-height: 650px;
+    }
+
+    .hero-image {
+        width: 100%;
+        height: 70%;
+
+        top: auto;
+        bottom: 0;
+    }
+
+    .hero-image::after {
+        content: "";
+
+        position: absolute;
+
+        inset: 0;
+
+        background: linear-gradient(
+            to bottom,
+            rgba(245,242,237,0.9),
+            transparent 40%
+        );
+    }
+
+    .hero-content {
+        left: 25px;
+        top: 30%;
+    }
+
+    .hero h1 {
+        font-size: 65px;
+    }
+
+    .hero-small {
+        font-size: 9px;
+    }
+
+    .hero-jp {
+        font-size: 12px;
+    }
+
+    .scroll {
+        display: none;
+    }
+
+
+    .section {
+        padding: 90px 25px;
+    }
+
+    .section h2 {
+        font-size: 50px;
+    }
+
+
+    /* CONCEPT */
+
+    .concept-image {
+        height: 450px;
+    }
+
+    .concept-content h2 {
+        font-size: 55px;
+    }
+
+    .concept-text {
+        font-size: 12px;
+    }
+
+
+    /* MENU */
+
+    .section-heading {
+        display: block;
+    }
+
+    .section-heading > p {
+        margin-top: 30px;
+    }
+
+    .menu-item {
+        grid-template-columns: 45px 1fr auto;
+
+        padding: 25px 0;
+    }
+
+    .menu-name {
+        display: block;
+    }
+
+    .menu-name h3 {
+        font-size: 25px;
+    }
+
+    .menu-name p {
+        font-size: 10px;
+    }
+
+    .menu-price {
+        font-size: 15px;
+    }
+
+
+    /* STYLE */
+
+    .style-grid {
+        grid-template-columns: 1fr;
+
+        gap: 50px;
+    }
+
+    .style-card img,
+    .style-large img {
+        height: 500px;
+    }
+
+
+    /* STAFF */
+
+    .staff-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .staff-image {
+        height: 500px;
+    }
+
+
+    /* SALON */
+
+    .salon {
+        display: block;
+    }
+
+    .salon-image {
+        height: 500px;
+    }
+
+    .salon-content {
+        padding: 90px 25px;
+    }
+
+
+    /* NEWS */
+
+    .news-item {
+        grid-template-columns: 90px 1fr 20px;
+
+        gap: 10px;
+    }
+
+    .news-item time {
+        font-size: 12px;
+    }
+
+    .news-item p {
+        font-size: 11px;
+    }
+
+
+    /* RESERVATION */
+
+    .reservation {
+        padding: 120px 25px;
+    }
+
+    .reservation h2 {
+        font-size: 60px;
+    }
+
+
+    /* FOOTER */
+
+    .footer {
+        padding: 50px 25px 25px;
+    }
+
+    .footer-top {
+        display: block;
+    }
+
+    .footer-links {
+        flex-wrap: wrap;
+
+        margin-top: 50px;
+
+        gap: 20px;
+    }
+
+    .footer-bottom {
+        margin-top: 50px;
+
+        display: block;
+    }
+
+    .footer-bottom a {
+        display: block;
+
+        margin-top: 10px;
+    }
+
+}
+
+/* =========================
+   MOBILE MENU - minimal adjustment
+   元のレイアウトを維持し、スマホ時のみナビを開閉
+========================= */
+@media (max-width: 900px) {
+    .menu-button {
+        position: relative;
+        z-index: 12;
+        flex: 0 0 40px;
+        margin-left: auto;
+        padding: 0;
+        cursor: pointer;
+    }
+
+    .menu-button span {
+        position: absolute;
+        left: 7px;
+        width: 25px;
+        margin: 0;
+        transition: top .25s ease, transform .25s ease;
+    }
+
+    .menu-button span:first-child {
+        top: 15px;
+    }
+
+    .menu-button span:last-child {
+        top: 23px;
+    }
+
+    .menu-button.is-open span:first-child {
+        top: 19px;
+        transform: rotate(45deg);
+    }
+
+    .menu-button.is-open span:last-child {
+        top: 19px;
+        transform: rotate(-45deg);
+    }
+
+    .nav.is-open {
+        display: flex;
+        position: fixed;
+        top: 0;
+        right: 0;
+        z-index: 11;
+        width: min(88vw, 410px);
+        height: 100vh;
+        height: 100dvh;
+        margin: 0;
+        padding: 132px 42px 48px;
+        flex-direction: column;
+        justify-content: flex-start;
+        gap: 0;
+        overflow-y: auto;
+        background: #e9e2d8;
+        border-left: 1px solid rgba(41, 39, 36, .12);
+        box-shadow: -18px 0 55px rgba(41, 39, 36, .12),
+                    0 0 0 100vmax rgba(30, 27, 24, .42);
+        animation: menuPanelIn .35s cubic-bezier(.22, .7, .25, 1) both;
+    }
+
+    .nav.is-open::before {
+        content: "MENU  /  NAVIGATION";
+        display: block;
+        margin-bottom: 32px;
+        padding-bottom: 18px;
+        border-bottom: 1px solid rgba(41, 39, 36, .22);
+        color: #81766a;
+        font-family: "Cormorant Garamond", serif;
+        font-size: 13px;
+        letter-spacing: .2em;
+    }
+
+    .nav.is-open a {
+        position: relative;
+        display: flex;
+        align-items: center;
+        min-height: 68px;
+        padding: 8px 28px 8px 0;
+        border-bottom: 1px solid rgba(41, 39, 36, .16);
+        color: #292724;
+        font-family: "Cormorant Garamond", serif;
+        font-size: 25px;
+        font-weight: 400;
+        letter-spacing: .08em;
+        transition: padding .25s ease, color .25s ease;
+    }
+
+    .nav.is-open a::before {
+        counter-increment: menu-item;
+        content: "0" counter(menu-item);
+        width: 38px;
+        flex: 0 0 38px;
+        color: #9a8b7a;
+        font-family: "Noto Sans JP", sans-serif;
+        font-size: 9px;
+        letter-spacing: .08em;
+    }
+
+    .nav.is-open a::after {
+        content: "↗";
+        position: absolute;
+        right: 2px;
+        top: 50%;
+        transform: translateY(-50%);
+        color: #8b7c6d;
+        font-family: "Noto Sans JP", sans-serif;
+        font-size: 14px;
+        transition: transform .25s ease;
+    }
+
+    .nav.is-open a:hover {
+        padding-left: 7px;
+        color: #8b7560;
+    }
+
+    .nav.is-open a:hover::after {
+        transform: translate(3px, -50%);
+    }
+
+    .nav.is-open {
+        counter-reset: menu-item;
+    }
+}
+
+@keyframes menuPanelIn {
+    from {
+        opacity: 0;
+        transform: translateX(28px);
+    }
+    to {
+        opacity: 1;
+        transform: translateX(0);
+    }
+}
+
+@media (max-width: 600px) {
+    .menu-button {
+        margin-left: auto;
+    }
+
+    .nav.is-open {
+        width: min(88vw, 410px);
+        padding: 118px 30px 38px;
+    }
+}
+
+
+/* =========================
+   IMAGE EDGE BLENDING
+   最初のHERO画像と最後のSALON画像以外の画像に適用
+========================= */
+
+.concept-image img,
+.style-card img,
+.staff-image img {
+    -webkit-mask-image: radial-gradient(
+        ellipse at center,
+        #000 70%,
+        rgba(0, 0, 0, 0.92) 82%,
+        transparent 100%
+    );
+    mask-image: radial-gradient(
+        ellipse at center,
+        #000 70%,
+        rgba(0, 0, 0, 0.92) 82%,
+        transparent 100%
+    );
+}

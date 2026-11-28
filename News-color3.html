@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LUMIÈRE公式サイトをオープンしました | LUMIÈRE Hair & Beauty Salon</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600&family=Noto+Sans+JP:wght@300;400;500&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="Home.css">
+    <link rel="stylesheet" href="News.css">
+</head>
+<body>
+
+<header class="header">
+    <a href="Home.html" class="logo">
+        LUMIÈRE
+        <span>HAIR & BEAUTY SALON</span>
+    </a>
+
+    <nav class="nav" id="site-nav">
+        <a href="Home.html#concept">CONCEPT</a>
+        <a href="Home.html#menu">MENU</a>
+        <a href="Home.html#style">STYLE</a>
+        <a href="Home.html#staff">STAFF</a>
+        <a href="Home.html#salon">SALON</a>
+    </nav>
+
+    <a href="Contact.html" class="header-reserve">CONTACT</a>
+
+    <button class="menu-button" type="button" aria-label="メニューを開く" aria-expanded="false" aria-controls="site-nav">
+        <span></span>
+        <span></span>
+    </button>
+</header>
+
+<main>
+
+    <section class="news-hero">
+        <p class="section-label">NEWS / INFORMATION</p>
+        <h1>News.</h1>
+        <p class="news-ja">お知らせ</p>
+        <div class="hero-line"></div>
+    </section>
+
+    <article class="article-wrap">
+
+        <div class="article-meta">
+            <time datetime="2026-08-15">2026.08.15</time>
+            <span class="article-category">NEWS</span>
+        </div>
+
+        <h1 class="article-title">LUMIÈRE公式サイトをオープンしました</h1>
+
+        <p class="article-lead">
+            このたび、LUMIÈRE Hair & Beauty Salonの
+            公式ウェブサイトを公開いたしました。
+        </p>
+
+        <div class="article-content">
+
+            <h2>LUMIÈREについて</h2>
+
+            <p>
+                LUMIÈREは、一人ひとりの個性やライフスタイルを大切にする
+                ヘア＆ビューティーサロンです。
+                お客様が自分らしい美しさに出会えるよう、
+                丁寧なカウンセリングと施術を心がけています。
+            </p>
+
+            <h2>サイトでご覧いただける内容</h2>
+
+            <p>
+                当サイトでは、サロンのコンセプトやメニュー、
+                ヘアスタイル、スタッフ紹介などをご覧いただけます。
+                お知らせページでは、営業に関するご案内や
+                季節のおすすめ情報を発信してまいります。
+            </p>
+
+            <h2>これからもよろしくお願いいたします</h2>
+
+            <p>
+                皆さまに安心してご利用いただけるサロンを目指してまいります。
+                今後ともLUMIÈREをどうぞよろしくお願いいたします。
+            </p>
+
+        </div>
+
+        <div class="article-note">
+            ご予約やメニューに関するご質問は、
+            お問い合わせページよりお気軽にご連絡ください。
+        </div>
+
+        <a href="Home.html#news" class="article-back">
+            BACK TO NEWS <span>→</span>
+        </a>
+
+    </article>
+
+    <section class="news-reservation">
+        <p class="section-label">RESERVATION</p>
+
+        <h2>Your new beauty<br>starts here.</h2>
+
+        <p>ご予約・お問い合わせはこちらから。</p>
+
+        <a href="Contact.html" class="reserve-button">
+            ONLINE RESERVATION <span>→</span>
+        </a>
+    </section>
+
+</main>
+
+<footer class="footer">
+
+    <div class="footer-top">
+
+        <div class="footer-logo">
+            LUMIÈRE
+            <span>HAIR & BEAUTY SALON</span>
+        </div>
+
+        <div class="footer-links">
+            <a href="Home.html#concept">CONCEPT</a>
+            <a href="Home.html#menu">MENU</a>
+            <a href="Home.html#style">STYLE</a>
+            <a href="Home.html#staff">STAFF</a>
+            <a href="Home.html#salon">SALON</a>
+        </div>
+
+    </div>
+
+    <div class="footer-bottom">
+        <p>© LUMIÈRE HAIR & BEAUTY SALON</p>
+        <a href="#">Instagram</a>
+    </div>
+
+</footer>
+
+<script>
+const menuButton = document.querySelector('.menu-button');
+const siteNav = document.querySelector('.nav');
+
+if (menuButton && siteNav) {
+
+    menuButton.addEventListener('click', () => {
+
+        const isOpen = siteNav.classList.toggle('is-open');
+
+        menuButton.classList.toggle('is-open', isOpen);
+
+        menuButton.setAttribute('aria-expanded', String(isOpen));
+
+        menuButton.setAttribute(
+            'aria-label',
+            isOpen ? 'メニューを閉じる' : 'メニューを開く'
+        );
+
+    });
+
+    siteNav.querySelectorAll('a').forEach((link) => {
+
+        link.addEventListener('click', () => {
+
+            siteNav.classList.remove('is-open');
+            menuButton.classList.remove('is-open');
+
+            menuButton.setAttribute('aria-expanded', 'false');
+            menuButton.setAttribute('aria-label', 'メニューを開く');
+
+        });
+
+    });
+
+    document.addEventListener('keydown', (event) => {
+
+        if (event.key === 'Escape') {
+
+            siteNav.classList.remove('is-open');
+            menuButton.classList.remove('is-open');
+
+            menuButton.setAttribute('aria-expanded', 'false');
+            menuButton.setAttribute('aria-label', 'メニューを開く');
+
+        }
+
+    });
+
+}
+</script>
+
+</body>
+</html>
